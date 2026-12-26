@@ -72,7 +72,7 @@ Hi, I'm Charles — a software developer from Taiwan running [YuDefine](https://
 | 🔌 [**web-nfc-bridge**](https://github.com/YuDefine/web-nfc-bridge) | Go · Nuxt 4 · PC/SC | 瀏覽器 NFC 讀寫橋接器，跨平台安裝包 (.pkg/.msi/.deb) |
 | 🧠 [**clade-template**](https://github.com/YuDefine/clade-template) | Claude Code · Template | 自建多專案 AI 配置中央倉模板（rules / plugins / hooks / skills），含投影層治理與 sanitization layer |
 | 🛡️ [**mac-mem-guard**](https://github.com/YuDefine/mac-mem-guard) | Shell | Mac Mini M4 16GB 全局記憶體保護套件，針對 Claude Code SSH 開發環境 |
-| 🤖 [**nuxt-edge-agentic-rag**](https://github.com/YuDefine/nuxt-edge-agentic-rag) | Nuxt · Cloudflare | Nuxt edge-native agentic RAG |
+| 🤖 **nuxt-edge-agentic-rag** | Nuxt · Cloudflare | Nuxt edge-native agentic RAG |
 | 🎬 [**swc-movie-box-office-analysis**](https://github.com/YuDefine/swc-movie-box-office-analysis) | Nuxt 4 · Python | 陽光女子合唱團台灣票房分析儀表板 |
 
 ### 個人專案
