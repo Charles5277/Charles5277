@@ -68,7 +68,7 @@ Hi, I'm Charles — a software developer from Taiwan running [YuDefine](https://
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| 🌱 [**nuxt-supabase-starter**](https://github.com/YuDefine/nuxt-supabase-starter) | Nuxt 4 · Supabase · Claude Code | Nuxt + Supabase 快速開發範本，含 AI 輔助工作流（SDD + TDD） |
+| 🌱 **nuxt-supabase-starter** | Nuxt 4 · Supabase · Claude Code | Nuxt + Supabase 快速開發範本，含 AI 輔助工作流（SDD + TDD） |
 | 🔌 [**web-nfc-bridge**](https://github.com/YuDefine/web-nfc-bridge) | Go · Nuxt 4 · PC/SC | 瀏覽器 NFC 讀寫橋接器，跨平台安裝包 (.pkg/.msi/.deb) |
 | 🧠 **clade-template** | Claude Code · Template | 自建多專案 AI 配置中央倉模板（rules / plugins / hooks / skills），含投影層治理與 sanitization layer |
 | 🛡️ [**mac-mem-guard**](https://github.com/YuDefine/mac-mem-guard) | Shell | Mac Mini M4 16GB 全局記憶體保護套件，針對 Claude Code SSH 開發環境 |
